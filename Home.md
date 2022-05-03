@@ -14,4 +14,9 @@ The purpose of the exampleBootstrap package is to share information with other d
 
 ![image](https://user-images.githubusercontent.com/101743897/166506175-ed71206c-9517-4bdb-b7de-2b58963c1399.png)
 
+**4. ExampleColoredGrowingSpinner.html**
+
+![image](https://user-images.githubusercontent.com/101743897/166506574-91a82dcf-f646-4294-b329-5b5a4c8de2b0.png)
+
+
 
