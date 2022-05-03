@@ -10,4 +10,8 @@ The purpose of the exampleBootstrap package is to share information with other d
 
 ![image](https://user-images.githubusercontent.com/101743897/166505886-46a84086-66ca-48af-8d1d-191bc4559fbb.png)
 
+**3. ExampleButtonInBootstrap.html**
+
+![image](https://user-images.githubusercontent.com/101743897/166506175-ed71206c-9517-4bdb-b7de-2b58963c1399.png)
+
 
