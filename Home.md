@@ -14,7 +14,7 @@ The purpose of the exampleBootstrap package is to share information with other d
 
 ![image](https://user-images.githubusercontent.com/101743897/166506175-ed71206c-9517-4bdb-b7de-2b58963c1399.png)
 
-**4. ExampleColoredGrowingSpinner.html**
+**4. ExampleFormRegisterCompanyWithBootstrap.html**
 
 ![image](https://user-images.githubusercontent.com/101743897/166506574-91a82dcf-f646-4294-b329-5b5a4c8de2b0.png)
 
@@ -25,4 +25,8 @@ The purpose of the exampleBootstrap package is to share information with other d
 **6. ExampleCustomersRegistrationBootstrapAndJquery.html** 
 
 ![image](https://user-images.githubusercontent.com/101743897/166507379-93425cf0-071b-4281-ba0e-a9465bef5012.png)
+
+**7. ExampleFormRegisterCompanyWithBootstrap.html**
+
+![image](https://user-images.githubusercontent.com/101743897/166507949-5e5527ca-6dc7-49a6-aaae-cf4ea3a7e226.png)
 
