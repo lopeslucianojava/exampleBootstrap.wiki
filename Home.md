@@ -18,5 +18,8 @@ The purpose of the exampleBootstrap package is to share information with other d
 
 ![image](https://user-images.githubusercontent.com/101743897/166506574-91a82dcf-f646-4294-b329-5b5a4c8de2b0.png)
 
+**5. ExampleCourseRegistrationBootstrap.html**
+
+![image](https://user-images.githubusercontent.com/101743897/166506879-3f6e9986-ed05-4a96-9f45-5f240f91e112.png)
 
 
