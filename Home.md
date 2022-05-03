@@ -22,4 +22,7 @@ The purpose of the exampleBootstrap package is to share information with other d
 
 ![image](https://user-images.githubusercontent.com/101743897/166506879-3f6e9986-ed05-4a96-9f45-5f240f91e112.png)
 
+**6. ExampleCustomersRegistrationBootstrapAndJquery.html** 
+
+![image](https://user-images.githubusercontent.com/101743897/166507379-93425cf0-071b-4281-ba0e-a9465bef5012.png)
 
