@@ -58,6 +58,9 @@ The purpose of the exampleBootstrap package is to share information with other d
 
 ![image](https://user-images.githubusercontent.com/101743897/166510358-a7eef6ab-ffb7-4ada-b3fe-e3e66b1cee4f.png)
 
+[**15. BootstrapCRUDDataTableDatabaseModalForm.html**](https://github.com/lopeslucianojava/exampleBootstrap/blob/main/BootstrapCRUDDataTableDatabaseModalForm.html) 
+
+![image](https://user-images.githubusercontent.com/101743897/170983605-b570640a-5d7c-42aa-87ff-d3820efb2621.png)
 
 
 
