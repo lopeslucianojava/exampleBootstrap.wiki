@@ -66,4 +66,7 @@ The purpose of the exampleBootstrap package is to share information with other d
 
 ![image](https://user-images.githubusercontent.com/101743897/170984065-52056f5f-f5ca-4d90-876a-900ea7cf2a21.png)
 
+[**17. BootstrapDataTableFilterRowFeature.html**](https://github.com/lopeslucianojava/exampleBootstrap/blob/main/BootstrapDataTableFilterRowFeature.html) 
+
+![image](https://user-images.githubusercontent.com/101743897/170985024-655404fe-4f6d-462a-9788-26379be943a6.png)
 
