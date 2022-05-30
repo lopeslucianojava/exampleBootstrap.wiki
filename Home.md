@@ -62,7 +62,8 @@ The purpose of the exampleBootstrap package is to share information with other d
 
 ![image](https://user-images.githubusercontent.com/101743897/170983605-b570640a-5d7c-42aa-87ff-d3820efb2621.png)
 
+[**16. BootstrapTableAddDeleteRowFeature.html**](https://github.com/lopeslucianojava/exampleBootstrap/blob/main/BootstrapTableAddDeleteRowFeature.html) 
 
-
+![image](https://user-images.githubusercontent.com/101743897/170984065-52056f5f-f5ca-4d90-876a-900ea7cf2a21.png)
 
 
